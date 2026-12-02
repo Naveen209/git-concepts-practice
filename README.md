@@ -6,3 +6,4 @@ feature-1 commit-2 added
 feature-1 commit-3 added
 #feature-2
 feature-2 commit-1 added
+feature-2 commit-2 added
